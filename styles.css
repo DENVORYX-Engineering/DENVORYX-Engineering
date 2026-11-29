@@ -58,3 +58,43 @@ body {
   .support-inner p { font-size: 15px; }
   .footer-inner > p, .footer-inner > span { font-size: 12px; }
 }
+
+
+/* Small, balanced second typography increase */
+.main-nav a { font-size: 15px; }
+.lang-toggle, .menu-toggle { font-size: 14px; }
+.nav-cta { font-size: 14px; }
+.eyebrow, .section-label { font-size: 13px; }
+.hero-lead { font-size: 19px; }
+.button { font-size: 15px; }
+.text-link { font-size: 15px; }
+.hero-note { font-size: 13px; }
+.visual-top, .visual-footer { font-size: 11px; }
+.visual-kicker { font-size: 12px; }
+.formula-card span { font-size: 12px; }
+.floating-tag small { font-size: 12px; }
+.hero-bottom { font-size: 11px; }
+.section-heading > p { font-size: 17px; }
+.image-caption { font-size: 11px; }
+.product-overline { font-size: 12px; }
+.product-info > p { font-size: 17px; }
+.feature-list li { font-size: 16px; }
+.price span { font-size: 13px; }
+.price-note { font-size: 15px !important; }
+.product-bottom .button { font-size: 14px; }
+.principles-grid p { font-size: 15px; }
+.about-copy p { font-size: 18px; }
+.about-signature { font-size: 12px; }
+.support-inner p { font-size: 16px; }
+.footer-inner > p, .footer-inner > span { font-size: 13px; }
+
+@media (max-width: 680px) {
+  .main-nav a { font-size: 17px; }
+  .hero-lead { font-size: 17px; }
+  .section-heading > p,
+  .product-info > p,
+  .about-copy p { font-size: 17px; }
+  .feature-list li { font-size: 16px; }
+  .price-note { font-size: 15px !important; }
+  .support-inner p { font-size: 16px; }
+}
