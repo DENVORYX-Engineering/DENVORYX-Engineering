@@ -257,3 +257,16 @@ body {
     text-align: center;
   }
 }
+
+
+/* Improve product image size on mobile only */
+@media (max-width: 680px) {
+  .product-image-wrap {
+    padding: 16px;
+    min-height: 340px;
+  }
+  .product-image-wrap img {
+    max-width: 95% !important;
+    max-height: 450px !important;
+  }
+}
