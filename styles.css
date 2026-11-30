@@ -222,3 +222,16 @@ body {
     max-height: 520px !important;
   }
 }
+
+
+/* Fine-tune product image to a more moderate size */
+.product-image-wrap img {
+  max-width: 80% !important;
+  max-height: 480px !important;
+}
+@media (max-width: 680px) {
+  .product-image-wrap img {
+    max-width: 80% !important;
+    max-height: 380px !important;
+  }
+}
