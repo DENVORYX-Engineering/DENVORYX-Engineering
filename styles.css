@@ -235,3 +235,25 @@ body {
     max-height: 380px !important;
   }
 }
+
+
+/* Mobile product purchase layout */
+@media (max-width: 680px) {
+  .product-info {
+    padding: 26px 20px;
+  }
+  .product-bottom {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 16px;
+  }
+  .product-bottom .price {
+    width: 100%;
+  }
+  .product-bottom .button {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+    text-align: center;
+  }
+}
