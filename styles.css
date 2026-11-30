@@ -270,3 +270,12 @@ body {
     max-height: 450px !important;
   }
 }
+
+
+/* Slightly enlarge product image further on mobile */
+@media (max-width: 680px) {
+  .product-image-wrap img {
+    max-width: 100% !important;
+    max-height: 490px !important;
+  }
+}
