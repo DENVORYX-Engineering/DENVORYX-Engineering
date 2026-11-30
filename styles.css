@@ -174,3 +174,22 @@ body {
     height: 92%;
   }
 }
+
+
+/* Final product image sizing: fill the available image area without cropping */
+.product-image-wrap img {
+  width: auto !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: 390px !important;
+  object-fit: contain !important;
+}
+@media (max-width: 680px) {
+  .product-image-wrap {
+    min-height: 300px;
+  }
+  .product-image-wrap img {
+    max-width: 100% !important;
+    max-height: 300px !important;
+  }
+}
