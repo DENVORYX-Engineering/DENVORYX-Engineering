@@ -370,3 +370,120 @@ body {
   width: 16px;
   height: 16px;
 }
+
+
+/* Technical Articles */
+.articles-section {
+  background: #fff;
+  padding: 88px 0;
+}
+.articles-inner {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 55px;
+  align-items: center;
+}
+.articles-inner h2 {
+  font-size: 39px;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  margin: 14px 0 14px;
+  color: #102840;
+}
+.articles-inner h2 em {
+  font-style: normal;
+  color: #188fd2;
+}
+.articles-inner > div > p {
+  color: #66798c;
+  font-size: 17px;
+  line-height: 1.9;
+  margin: 0;
+  max-width: 430px;
+}
+.article-card {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 22px;
+  padding: 30px 32px;
+  border: 1px solid #dfe8ef;
+  background: #f7fafc;
+  box-shadow: 0 14px 45px rgba(18,48,75,.06);
+  transition: .2s;
+}
+.article-card:hover {
+  transform: translateY(-3px);
+  border-color: #9dc9e5;
+  box-shadow: 0 18px 50px rgba(18,48,75,.1);
+}
+.article-card-index {
+  color: #188fd2;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.article-card-copy {
+  min-width: 0;
+}
+.article-tag {
+  color: #188fd2;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+.article-card h3 {
+  color: #102840;
+  font-size: 23px;
+  line-height: 1.35;
+  margin: 10px 0 12px;
+}
+.article-card p {
+  color: #66798c;
+  font-size: 15px;
+  line-height: 1.85;
+  margin: 0;
+}
+.article-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 17px;
+  color: #127db8;
+  font-size: 14px;
+  font-weight: 700;
+}
+.article-link span {
+  font-size: 16px;
+}
+.rtl .articles-inner {
+  direction: rtl;
+}
+.rtl .article-card {
+  text-align: right;
+}
+@media (max-width: 680px) {
+  .articles-section {
+    padding: 68px 0;
+  }
+  .articles-inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .articles-inner h2 {
+    font-size: 32px;
+  }
+  .articles-inner > div > p {
+    font-size: 16px;
+  }
+  .article-card {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 25px 22px;
+  }
+  .article-card h3 {
+    font-size: 21px;
+  }
+  .article-card p {
+    font-size: 15px;
+  }
+}
