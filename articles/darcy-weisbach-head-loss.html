@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08172b">
+  <meta name="description" content="A practical guide to Darcy–Weisbach head loss calculation in water pipelines, with a verified engineering example using DENVORYX Hydraulic Calculator.">
+  <title>Darcy–Weisbach Head Loss Calculation | DENVORYX Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=20261130-articles1">
+  <style>
+    .article-page{background:#f6f9fc;min-height:100vh}
+    .article-hero{background:#071629;color:#fff;padding:82px 0 72px}
+    .article-hero .section-label{margin-bottom:18px}
+    .article-hero h1{max-width:900px;font-size:clamp(36px,5vw,58px);line-height:1.12;letter-spacing:-2px;margin:0 0 20px}
+    .article-hero h1 em{font-style:normal;color:#58baf0}
+    .article-hero p{max-width:760px;color:#b3c5d7;font-size:18px;line-height:1.9;margin:0}
+    .article-main{padding:70px 0 90px}
+    .article-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:55px;align-items:start}
+    .article-content{background:#fff;border:1px solid #e1e9f0;padding:52px 58px;box-shadow:0 15px 50px rgba(18,48,75,.06)}
+    .article-content h2{color:#102840;font-size:29px;line-height:1.3;margin:38px 0 16px}
+    .article-content h2:first-of-type{margin-top:0}
+    .article-content h3{color:#183750;font-size:21px;margin:28px 0 12px}
+    .article-content p,.article-content li{color:#52697d;font-size:17px;line-height:2}
+    .article-content ul{padding-left:24px}
+    .article-content strong{color:#193b58}
+    .equation{background:#f2f7fb;border-left:3px solid #188fd2;padding:16px 20px;margin:18px 0;color:#153a57;font-family:Georgia,serif;font-size:19px}
+    .article-table{width:100%;border-collapse:collapse;margin:22px 0}
+    .article-table th,.article-table td{padding:12px 14px;border:1px solid #dce5ee;text-align:left;font-size:15px}
+    .article-table th{background:#eef4f8;color:#193b58}
+    .article-table td{color:#52697d;background:#fff}
+    .article-cta{background:#071629;color:#fff;padding:30px;border:1px solid #183754}
+    .article-cta .section-label{margin-bottom:10px}
+    .article-cta h2{color:#fff;font-size:24px;margin:8px 0 12px}
+    .article-cta p{color:#aebfd0;font-size:14px;line-height:1.9;margin:0 0 20px}
+    .article-back{display:inline-flex;align-items:center;gap:8px;color:#188fd2;font-size:14px;font-weight:700;margin-bottom:24px}
+    .article-note{background:#f0f7fb;border:1px solid #d6e8f3;padding:18px 20px;color:#52697d;font-size:15px;line-height:1.9}
+    .rtl .article-hero,.rtl .article-content,.rtl .article-cta{direction:rtl}
+    .rtl .article-content ul{padding-left:0;padding-right:24px}
+    .rtl .article-content .equation{border-left:0;border-right:3px solid #188fd2}
+    .rtl .article-table th,.rtl .article-table td{text-align:right}
+    @media(max-width:850px){.article-layout{grid-template-columns:1fr}.article-content{padding:38px 30px}}
+    @media(max-width:680px){.article-hero{padding:58px 0}.article-hero h1{font-size:36px}.article-hero p{font-size:16px}.article-main{padding:45px 0}.article-content{padding:28px 21px}.article-content h2{font-size:25px}.article-content p,.article-content li{font-size:16px}.article-table th,.article-table td{padding:9px 8px}.article-cta{padding:24px}}
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="../index.html" aria-label="DENVORYX Engineering home">
+      <img class="brand-logo" src="../Denvoryx%20Engineering%20Badge.png" alt="DENVORYX Engineering logo">
+      <span class="brand-name">DENVORYX <small>ENGINEERING</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="../index.html#home" data-i18n="navHome">Home</a>
+      <a href="../index.html#products" data-i18n="navProducts">Products</a>
+      <a href="darcy-weisbach-head-loss.html" data-i18n="navArticles">Technical Articles</a>
+      <a href="../index.html#about" data-i18n="navAbout">About</a>
+      <a href="../index.html#support" data-i18n="navSupport">Support</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">FA</button>
+      <a class="nav-cta" href="../index.html#products" data-i18n="navExplore">Explore products</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+<main class="article-page">
+<section class="article-hero">
+  <div class="container">
+    <div class="section-label" data-i18n="articleLabel">TECHNICAL ARTICLE / HYDRAULICS</div>
+    <h1 data-i18n="articlePageTitle">Darcy–Weisbach Head Loss Calculation in <em>Pipe Systems</em></h1>
+    <p data-i18n="articlePageIntro">A practical guide for engineers, with a verified water-pipeline example calculated with DENVORYX Hydraulic Calculator.</p>
+  </div>
+</section>
+<section class="article-main">
+<div class="container article-layout">
+<article class="article-content">
+<a class="article-back" href="../index.html#articles" data-i18n="backArticles">← Technical Articles</a>
+
+<h2 data-i18n="s1">1. Darcy–Weisbach Equation</h2>
+<p data-i18n="p1">The Darcy–Weisbach equation is widely used to calculate friction head loss in a pipe.</p>
+<div class="equation">h<sub>f</sub> = f · (L/D) · (V² / 2g)</div>
+<p data-i18n="p2">Here, <strong>h<sub>f</sub></strong> is friction head loss, <strong>f</strong> is the Darcy friction factor, <strong>L</strong> is pipe length, <strong>D</strong> is internal diameter, <strong>V</strong> is mean flow velocity, and <strong>g</strong> is gravitational acceleration.</p>
+
+<h2 data-i18n="s2">2. Flow Velocity</h2>
+<p data-i18n="p3">For a circular pipe, the cross-sectional area and mean velocity are calculated from:</p>
+<div class="equation">A = πD² / 4<br>V = Q / A</div>
+
+<h2 data-i18n="s3">3. Reynolds Number</h2>
+<p data-i18n="p4">Reynolds number helps identify the flow regime and select an appropriate friction-factor calculation method.</p>
+<div class="equation">Re = VD / ν</div>
+
+<h2 data-i18n="s4">4. Darcy Friction Factor</h2>
+<p data-i18n="p5">For turbulent flow, the friction factor depends on Reynolds number and relative roughness. In this example, the Swamee–Jain relationship is used:</p>
+<div class="equation">f = 0.25 / [log<sub>10</sub>( ε/(3.7D) + 5.74/Re<sup>0.9</sup> )]²</div>
+
+<h2 data-i18n="s5">5. Verified Engineering Example</h2>
+<p data-i18n="p6">Consider the following water-pipeline conditions. The values below are the same inputs used to verify the calculation in DENVORYX Hydraulic Calculator.</p>
+<table class="article-table">
+<tr><th>Parameter</th><th>Value</th><th>Unit</th></tr>
+<tr><td>Flow rate</td><td>0.020</td><td>m³/s</td></tr>
+<tr><td>Kinematic viscosity</td><td>1 × 10⁻⁶</td><td>m²/s</td></tr>
+<tr><td>Pipe length</td><td>100</td><td>m</td></tr>
+<tr><td>Internal diameter</td><td>100</td><td>mm</td></tr>
+<tr><td>Absolute roughness</td><td>0.15</td><td>mm</td></tr>
+<tr><td>Minor-loss coefficient sum</td><td>0</td><td>–</td></tr>
+<tr><td>Elevation difference</td><td>10</td><td>m</td></tr>
+</table>
+
+<h3 data-i18n="calc1">Step 1 — Cross-sectional area and velocity</h3>
+<div class="equation">D = 0.100 m<br>A = 0.007854 m²<br>V = 2.546479 m/s</div>
+
+<h3 data-i18n="calc2">Step 2 — Reynolds number</h3>
+<div class="equation">Re = 254,647.91<br>Flow regime = Turbulent</div>
+
+<h3 data-i18n="calc3">Step 3 — Darcy friction factor</h3>
+<div class="equation">f = 0.022743</div>
+
+<h3 data-i18n="calc4">Step 4 — Friction head loss</h3>
+<div class="equation">h<sub>f</sub> = 7.519421 m</div>
+
+<h3 data-i18n="calc5">Step 5 — Total required head for this scenario</h3>
+<p data-i18n="p7">Because the minor-loss coefficient sum is zero, the only additional hydraulic head in this example is the 10 m elevation difference.</p>
+<div class="equation">H<sub>total</sub> = h<sub>f</sub> + Δz<br>H<sub>total</sub> = 7.519421 + 10 = <strong>17.519421 m</strong></div>
+
+<div class="article-note" data-i18n="verifiedNote">The numerical results above were checked against the DENVORYX Hydraulic Calculator using the stated SI inputs. Minor losses are excluded from this specific example because the total K value is set to zero.</div>
+
+<h2 data-i18n="s6">6. Minor Head Losses</h2>
+<p data-i18n="p8">Valves, elbows, tees and other fittings can add local losses. These are commonly represented by:</p>
+<div class="equation">h<sub>m</sub> = K · V² / (2g)</div>
+<p data-i18n="p9">For a complete system analysis, friction losses, minor losses and elevation changes should be considered together.</p>
+
+<h2 data-i18n="s7">7. Darcy–Weisbach vs. Hazen–Williams</h2>
+<p data-i18n="p10">Darcy–Weisbach is a general friction-loss relationship that incorporates flow conditions and pipe roughness. Hazen–Williams is an empirical method widely used for water systems. The appropriate method should be selected according to the fluid, project requirements and applicable design practice.</p>
+
+<h2 data-i18n="s8">8. Why a Calculation Tool Helps</h2>
+<p data-i18n="p11">Engineering calculations are often repeated for different flow rates, pipe diameters, materials and scenarios. A dedicated calculator can make these iterations faster and more consistent while keeping the main calculation steps visible for review.</p>
+
+<h2 data-i18n="s9">9. DENVORYX Hydraulic Calculator</h2>
+<p data-i18n="p12">DENVORYX Hydraulic Calculator supports Darcy–Weisbach and Hazen–Williams methods, with selectable SI and English unit systems, for practical hydraulic calculations in pressurized pipe-flow systems.</p>
+<a class="button button-primary" href="https://whateveruwant.sellfile.ir/prod-2197722-DENVORYX+Hydraulic+Calculator+%D9%86%D8%B1%D9%85%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1+%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA+%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9%DB%8C.html" target="_blank" rel="noopener noreferrer" data-i18n="buyButton">View Product & Purchase ↗</a>
+</article>
+
+<aside>
+<div class="article-cta">
+<div class="section-label" data-i18n="ctaLabel">FEATURED PRODUCT</div>
+<h2>DENVORYX Hydraulic Calculator</h2>
+<p data-i18n="ctaText">Run Darcy–Weisbach and Hazen–Williams calculations with selectable SI and English units.</p>
+<a class="button button-primary" href="https://whateveruwant.sellfile.ir/prod-2197722-DENVORYX+Hydraulic+Calculator+%D9%86%D8%B1%D9%85%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1+%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA+%D9%87%D9%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9%DB%8C.html" target="_blank" rel="noopener noreferrer" data-i18n="buyButton">View Product & Purchase ↗</a>
+</div>
+</aside>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-inner">
+<a class="brand footer-brand" href="../index.html#home"><img class="brand-logo" src="../Denvoryx%20Engineering%20Badge.png" alt="DENVORYX Engineering logo"><span class="brand-name">DENVORYX <small>ENGINEERING</small></span></a>
+<p data-i18n="footerText">Engineering Software & Digital Solutions</p>
+<span>© <span id="year"></span> DENVORYX Engineering</span>
+</div>
+</footer>
+<script>
+const translations={en:{navHome:"Home",navProducts:"Products",navArticles:"Technical Articles",navAbout:"About",navSupport:"Support",navExplore:"Explore products",articleLabel:"TECHNICAL ARTICLE / HYDRAULICS",articlePageTitle:"Darcy–Weisbach Head Loss Calculation in <em>Pipe Systems</em>",articlePageIntro:"A practical guide for engineers, with a verified water-pipeline example calculated with DENVORYX Hydraulic Calculator.",backArticles:"← Technical Articles",s1:"1. Darcy–Weisbach Equation",p1:"The Darcy–Weisbach equation is widely used to calculate friction head loss in a pipe.",p2:"Here, <strong>h<sub>f</sub></strong> is friction head loss, <strong>f</strong> is the Darcy friction factor, <strong>L</strong> is pipe length, <strong>D</strong> is internal diameter, <strong>V</strong> is mean flow velocity, and <strong>g</strong> is gravitational acceleration.",s2:"2. Flow Velocity",p3:"For a circular pipe, the cross-sectional area and mean velocity are calculated from:",s3:"3. Reynolds Number",p4:"Reynolds number helps identify the flow regime and select an appropriate friction-factor calculation method.",s4:"4. Darcy Friction Factor",p5:"For turbulent flow, the friction factor depends on Reynolds number and relative roughness. In this example, the Swamee–Jain relationship is used:",s5:"5. Verified Engineering Example",p6:"Consider the following water-pipeline conditions. The values below are the same inputs used to verify the calculation in DENVORYX Hydraulic Calculator.",calc1:"Step 1 — Cross-sectional area and velocity",calc2:"Step 2 — Reynolds number",calc3:"Step 3 — Darcy friction factor",calc4:"Step 4 — Friction head loss",calc5:"Step 5 — Total required head for this scenario",p7:"Because the minor-loss coefficient sum is zero, the only additional hydraulic head in this example is the 10 m elevation difference.",verifiedNote:"The numerical results above were checked against the DENVORYX Hydraulic Calculator using the stated SI inputs. Minor losses are excluded from this specific example because the total K value is set to zero.",s6:"6. Minor Head Losses",p8:"Valves, elbows, tees and other fittings can add local losses. These are commonly represented by:",p9:"For a complete system analysis, friction losses, minor losses and elevation changes should be considered together.",s7:"7. Darcy–Weisbach vs. Hazen–Williams",p10:"Darcy–Weisbach is a general friction-loss relationship that incorporates flow conditions and pipe roughness. Hazen–Williams is an empirical method widely used for water systems. The appropriate method should be selected according to the fluid, project requirements and applicable design practice.",s8:"8. Why a Calculation Tool Helps",p11:"Engineering calculations are often repeated for different flow rates, pipe diameters, materials and scenarios. A dedicated calculator can make these iterations faster and more consistent while keeping the main calculation steps visible for review.",s9:"9. DENVORYX Hydraulic Calculator",p12:"DENVORYX Hydraulic Calculator supports Darcy–Weisbach and Hazen–Williams methods, with selectable SI and English unit systems, for practical hydraulic calculations in pressurized pipe-flow systems.",buyButton:"View Product & Purchase ↗",ctaLabel:"FEATURED PRODUCT",ctaText:"Run Darcy–Weisbach and Hazen–Williams calculations with selectable SI and English units.",footerText:"Engineering Software & Digital Solutions"},fa:{navHome:"خانه",navProducts:"محصولات",navArticles:"مقالات فنی",navAbout:"درباره ما",navSupport:"پشتیبانی",navExplore:"مشاهده محصولات",articleLabel:"مقاله فنی / هیدرولیک",articlePageTitle:"محاسبه افت هد در <em>خطوط لوله</em> با روش دارسی–ویسباخ",articlePageIntro:"راهنمای عملی برای مهندسان، همراه با یک مثال کنترل‌شده از خط انتقال آب که با DENVORYX Hydraulic Calculator محاسبه شده است.",backArticles:"→ مقالات فنی",s1:"۱. معادله دارسی–ویسباخ",p1:"معادله دارسی–ویسباخ یکی از روابط پرکاربرد برای محاسبه افت هد اصطکاکی در لوله است.",p2:"در این رابطه، <strong>h<sub>f</sub></strong> افت هد اصطکاکی، <strong>f</strong> ضریب اصطکاک دارسی، <strong>L</strong> طول لوله، <strong>D</strong> قطر داخلی، <strong>V</strong> سرعت متوسط جریان و <strong>g</strong> شتاب گرانش است.",s2:"۲. سرعت جریان",p3:"برای یک لوله دایره‌ای، سطح مقطع و سرعت متوسط جریان از روابط زیر محاسبه می‌شوند:",s3:"۳. عدد رینولدز",p4:"عدد رینولدز برای تشخیص رژیم جریان و انتخاب روش مناسب محاسبه ضریب اصطکاک استفاده می‌شود.",s4:"۴. ضریب اصطکاک دارسی",p5:"در جریان آشفته، ضریب اصطکاک به عدد رینولدز و زبری نسبی وابسته است. در این مثال از رابطه Swamee–Jain استفاده شده است.",s5:"۵. مثال محاسباتی کنترل‌شده",p6:"مشخصات زیر مربوط به یک خط انتقال آب است. همین ورودی‌ها برای کنترل محاسبات در DENVORYX Hydraulic Calculator استفاده شده‌اند.",calc1:"مرحله اول — سطح مقطع و سرعت",calc2:"مرحله دوم — عدد رینولدز",calc3:"مرحله سوم — ضریب اصطکاک دارسی",calc4:"مرحله چهارم — افت هد اصطکاکی",calc5:"مرحله پنجم — هد کل موردنیاز در این سناریو",p7:"چون مجموع ضرایب افت موضعی صفر در نظر گرفته شده است، تنها هد اضافی در این مثال همان ۱۰ متر اختلاف ارتفاع است.",verifiedNote:"نتایج عددی بالا با استفاده از ورودی‌های SI ذکرشده با DENVORYX Hydraulic Calculator کنترل شده‌اند. به دلیل صفر بودن مجموع K، افت‌های موضعی در این مثال لحاظ نشده‌اند.",s6:"۶. افت‌های موضعی",p8:"شیرآلات، زانوها، سه‌راهی‌ها و سایر اتصالات می‌توانند باعث افت موضعی شوند. این افت معمولاً از رابطه زیر بیان می‌شود:",p9:"برای تحلیل کامل سیستم، افت اصطکاکی، افت موضعی و تغییرات ارتفاع باید به‌صورت هم‌زمان در نظر گرفته شوند.",s7:"۷. مقایسه دارسی–ویسباخ و هیزن–ویلیامز",p10:"دارسی–ویسباخ رابطه‌ای عمومی برای افت اصطکاکی است که شرایط جریان و زبری لوله را در نظر می‌گیرد. هیزن–ویلیامز روشی تجربی است که در سیستم‌های آب کاربرد گسترده‌ای دارد. انتخاب روش باید با توجه به نوع سیال، الزامات پروژه و روش طراحی مورد استفاده انجام شود.",s8:"۸. چرا ابزار محاسباتی مفید است؟",p11:"محاسبات مهندسی معمولاً برای دبی‌ها، قطرها، جنس لوله‌ها و سناریوهای مختلف تکرار می‌شوند. یک ماشین‌حساب تخصصی می‌تواند این تکرارها را سریع‌تر و منظم‌تر کند و در عین حال مراحل اصلی محاسبه را برای کنترل حفظ کند.",s9:"۹. DENVORYX Hydraulic Calculator",p12:"DENVORYX Hydraulic Calculator از روش‌های دارسی–ویسباخ و هیزن–ویلیامز و سیستم‌های واحد SI و English برای محاسبات کاربردی هیدرولیکی در سیستم‌های جریان تحت فشار پشتیبانی می‌کند.",buyButton:"مشاهده محصول و خرید ←",ctaLabel:"محصول پیشنهادی",ctaText:"محاسبات دارسی–ویسباخ و هیزن–ویلیامز را با امکان انتخاب واحدهای SI و English انجام دهید.",footerText:"نرم‌افزارهای مهندسی و راهکارهای دیجیتال"}};
+let currentLang=localStorage.getItem("denvoryx-language")==="fa"?"fa":"en";
+const toggle=document.getElementById("langToggle");
+function setLanguage(lang){currentLang=lang;localStorage.setItem("denvoryx-language",lang);document.documentElement.lang=lang;document.body.classList.toggle("rtl",lang==="fa");document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.innerHTML=translations[lang][key]});toggle.textContent=lang==="en"?"FA":"EN";}
+setLanguage(currentLang);
+toggle.addEventListener("click",()=>setLanguage(currentLang==="en"?"fa":"en"));
+const menu=document.getElementById("menuToggle");
+menu.addEventListener("click",()=>{const nav=document.querySelector(".main-nav");const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));});
+document.querySelectorAll(".main-nav a").forEach(a=>a.addEventListener("click",()=>{document.querySelector(".main-nav").classList.remove("open");menu.setAttribute("aria-expanded","false");}));
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
