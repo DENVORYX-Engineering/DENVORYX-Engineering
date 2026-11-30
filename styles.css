@@ -206,3 +206,19 @@ body {
     max-height: 450px !important;
   }
 }
+
+
+/* Remove product image caption and enlarge image */
+.product-image-wrap .image-caption {
+  display: none !important;
+}
+.product-image-wrap img {
+  max-width: 175% !important;
+  max-height: 680px !important;
+}
+@media (max-width: 680px) {
+  .product-image-wrap img {
+    max-width: 175% !important;
+    max-height: 520px !important;
+  }
+}
