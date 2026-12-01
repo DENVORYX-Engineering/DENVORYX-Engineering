@@ -538,3 +538,18 @@ body {
     font-size: 14px;
   }
 }
+
+/* Improve readability of Support contact information */
+#support .contact-label {
+  color: #b8cde2;
+}
+#support .contact-links a strong {
+  color: #ffffff;
+}
+#support .contact-email-link strong {
+  color: #ffffff;
+}
+#support .copy-email {
+  color: #bfe2ff;
+  border-color: rgba(143,202,255,.8);
+}
