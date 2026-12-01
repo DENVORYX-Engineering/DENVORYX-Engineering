@@ -487,3 +487,54 @@ body {
     font-size: 15px;
   }
 }
+
+/* Copyable contact email */
+.contact-email-item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.contact-email-link {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: inherit;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.contact-email-link strong {
+  color: #eaf3ff;
+  font-size: 15px;
+  font-weight: 600;
+}
+.copy-email {
+  border: 1px solid rgba(85,170,255,.55);
+  border-radius: 4px;
+  background: rgba(20,75,115,.25);
+  color: #8fcaff;
+  padding: 7px 13px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background .2s, color .2s, border-color .2s;
+}
+.copy-email:hover {
+  background: #168fd2;
+  border-color: #168fd2;
+  color: #fff;
+}
+.copy-email:focus-visible {
+  outline: 2px solid #8fcaff;
+  outline-offset: 3px;
+}
+@media (max-width: 680px) {
+  .contact-email-item {
+    align-items: flex-start;
+    gap: 9px;
+  }
+  .contact-email-link strong {
+    font-size: 14px;
+  }
+}
