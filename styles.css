@@ -553,3 +553,29 @@ body {
   color: #bfe2ff;
   border-color: rgba(143,202,255,.8);
 }
+
+
+/* Support section: dark text on the light background for clear contrast */
+#support .contact-label {
+  color: #40566b !important;
+}
+#support .contact-links a strong,
+#support .contact-email-link strong {
+  color: #102840 !important;
+}
+#support .contact-icon {
+  stroke: #127db8;
+}
+#support .contact-icon .icon-fill {
+  fill: #127db8;
+}
+#support .copy-email {
+  color: #102840;
+  background: #ffffff;
+  border-color: #9bb4c8;
+}
+#support .copy-email:hover {
+  color: #ffffff;
+  background: #168fd2;
+  border-color: #168fd2;
+}
