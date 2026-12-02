@@ -637,3 +637,39 @@ body {
     font-size: 29px;
   }
 }
+
+
+/* Site-wide typography hierarchy — shared by homepage and article pages */
+.section-label,
+.eyebrow {
+  font-size: 18px !important;
+  font-weight: 800 !important;
+  line-height: 1.35 !important;
+  letter-spacing: 1.4px !important;
+}
+.product-overline {
+  font-size: 16px !important;
+  font-weight: 800 !important;
+}
+.section-heading h2,
+.articles-inner h2,
+.about-section h2 {
+  font-size: 40px;
+  line-height: 1.18;
+}
+.section-heading > p,
+.product-info > p,
+.articles-inner > div > p,
+.about-copy p,
+.support-inner p {
+  font-size: 16px;
+  line-height: 1.85;
+}
+@media (max-width: 680px) {
+  .section-label,
+  .eyebrow { font-size: 16px !important; letter-spacing: 1px !important; }
+  .product-overline { font-size: 15px !important; }
+  .section-heading h2,
+  .articles-inner h2,
+  .about-section h2 { font-size: 33px; }
+}
