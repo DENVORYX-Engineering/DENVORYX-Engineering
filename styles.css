@@ -847,3 +847,35 @@ body { font-size: var(--type-body); }
   .product-info h3, .article-card h3 { font-size: 20px !important; }
   .principles-grid h3 { font-size: 18px !important; }
 }
+
+
+/* DENVORYX — final slightly smaller heading scale, Dec 03 2026 */
+.hero .eyebrow, .section-label {
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+  letter-spacing: 1.2px !important;
+}
+.hero h1 {
+  font-size: clamp(44px, 4.1vw, 48px) !important;
+  line-height: 1.12 !important;
+  letter-spacing: -1.5px !important;
+}
+.section-heading h2, .articles-inner h2, .about-section h2, .support-inner h2 {
+  font-size: clamp(30px, 2.7vw, 33px) !important;
+  line-height: 1.22 !important;
+}
+.product-info h3, .article-card h3 {
+  font-size: 21px !important;
+  line-height: 1.32 !important;
+}
+.principles-grid h3 { font-size: 18px !important; line-height: 1.35 !important; }
+.support-inner h2 { font-size: 27px !important; }
+@media (max-width: 680px) {
+  .hero .eyebrow, .section-label { font-size: 12px !important; }
+  .hero h1 { font-size: 34px !important; line-height: 1.15 !important; letter-spacing: -1px !important; }
+  .section-heading h2, .articles-inner h2, .about-section h2, .support-inner h2 {
+    font-size: 27px !important; line-height: 1.24 !important;
+  }
+  .product-info h3, .article-card h3 { font-size: 20px !important; }
+  .principles-grid h3 { font-size: 18px !important; }
+}
