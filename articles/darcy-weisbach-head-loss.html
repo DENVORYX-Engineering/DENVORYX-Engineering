@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=20261203-typography-hierarchy-v2">
+  <link rel="stylesheet" href="../styles.css?v=20261203-compact-v3">
   <style>
     .article-page{background:#f6f9fc;min-height:100vh}
     .article-hero{background:#071629;color:#fff;padding:82px 0 72px}
@@ -141,6 +141,20 @@
   .article-cta h2 { font-size: 25px !important; }
 }
 
+
+/* DENVORYX — final slightly smaller heading scale, Dec 03 2026 */
+.article-hero .section-label, .article-cta .section-label { font-size: 13px !important; line-height: 1.4 !important; letter-spacing: 1.2px !important; }
+.article-hero h1 { font-size: clamp(44px, 4.1vw, 48px) !important; line-height: 1.14 !important; letter-spacing: -1.4px !important; }
+.article-content h2 { font-size: 25px !important; line-height: 1.28 !important; }
+.article-content h3 { font-size: 18px !important; line-height: 1.32 !important; }
+.article-cta h2 { font-size: 26px !important; line-height: 1.24 !important; }
+@media (max-width: 680px) {
+ .article-hero .section-label, .article-cta .section-label { font-size: 12px !important; }
+ .article-hero h1 { font-size: 34px !important; line-height: 1.16 !important; }
+ .article-content h2 { font-size: 23px !important; }
+ .article-content h3 { font-size: 18px !important; }
+ .article-cta h2 { font-size: 24px !important; }
+}
 </style>
 </head>
 <body>
