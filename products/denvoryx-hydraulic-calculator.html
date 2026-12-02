@@ -17,12 +17,12 @@
     .brand{font-weight:800;letter-spacing:1.3px}.brand small{display:block;color:#78bfe8;font-size:9px;letter-spacing:2.5px}
     .top-actions{display:flex;align-items:center;gap:12px}.top a.back{font-size:12px;color:#c5d5e4}.lang{background:transparent;color:#d9e8f6;border:1px solid #36506a;border-radius:5px;padding:7px 11px;cursor:pointer}
     .hero{background:radial-gradient(ellipse at 82% 35%,#153d60 0%,#0a2039 40%,#071629 78%);color:#fff;padding:78px 0 70px}
-    .eyebrow,.label{font-size:10px;font-weight:700;letter-spacing:2px;color:#46b4f1;text-transform:uppercase}
+    .eyebrow,.label{font-size:16px;font-weight:800;letter-spacing:1.8px;color:#46b4f1;text-transform:uppercase;line-height:1.4}
     h1{font-size:clamp(36px,5vw,58px);line-height:1.12;letter-spacing:-2px;margin:18px 0 18px;max-width:760px}
     h1 em{font-style:normal;color:var(--cyan)}.lead{max-width:760px;color:#c0d0df;font-size:16px;line-height:1.9}
     .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border-radius:4px;font-size:12px;font-weight:700}
     .primary{background:var(--blue);color:#fff}.secondary{border:1px solid #63809a;color:#e5f1f8}
-    .section{padding:76px 0}.soft{background:var(--pale)}.heading{max-width:760px;margin-bottom:34px}.heading h2{font-size:clamp(27px,3vw,38px);line-height:1.2;margin:10px 0;color:var(--ink)}.heading p{color:var(--muted);margin:0}
+    .section{padding:76px 0}.soft{background:var(--pale)}.heading{max-width:760px;margin-bottom:34px}.heading h2{font-size:clamp(27px,3vw,38px);line-height:1.2;margin:10px 0;color:var(--ink)}.heading p{color:var(--muted);margin:0;font-size:16px}
     .showcase{background:#e8eff5;border:1px solid #dce6ee;padding:24px;display:grid;grid-template-columns:1fr;gap:12px}
     .showcase img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;background:#fff;border:1px solid #d5e0e8;box-shadow:0 12px 35px rgba(18,44,69,.12)}
     .caption{font-size:10px;letter-spacing:1.4px;color:#64798b;font-weight:700}
@@ -34,8 +34,8 @@
     .faq{display:grid;grid-template-columns:1fr 1fr;gap:16px}.faq article{padding:20px;border:1px solid var(--line)}.faq h3{font-size:15px;margin:0 0 8px}.faq p{font-size:13px;color:var(--muted);margin:0}
     footer{background:#061426;color:#8da2b5;padding:25px 0;font-size:11px}.foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.foot a{color:#8fcff2}
     .rtl{direction:rtl;font-family:Vazirmatn,Arial,sans-serif}.rtl h1,.rtl h2,.rtl h3{letter-spacing:0}.rtl .example table td,.rtl .example table th{text-align:right}.rtl .scope ul{padding-left:0;padding-right:20px}
-    @media(max-width:760px){.hero{padding:58px 0}.features{grid-template-columns:1fr 1fr}.method-grid,.scope,.faq{grid-template-columns:1fr}.purchase{display:block}.purchase .price{margin:18px 0}.top-inner{align-items:flex-start}}
-    @media(max-width:480px){.container{width:min(100% - 30px,520px)}.features{grid-template-columns:1fr}.showcase{padding:12px}.hero h1{letter-spacing:-1px}}
+    @media(max-width:760px){.hero{padding:58px 0}.features{grid-template-columns:1fr 1fr}.method-grid,.scope,.faq{grid-template-columns:1fr}.purchase{display:block}.purchase .price{margin:18px 0}.top-inner{align-items:flex-start}.eyebrow,.label{font-size:15px;letter-spacing:1.2px}}
+    @media(max-width:480px){.container{width:min(100% - 30px,520px)}.features{grid-template-columns:1fr}.showcase{padding:12px}.hero h1{letter-spacing:-1px}.eyebrow,.label{font-size:14px;letter-spacing:1px}}
   </style>
 </head>
 <body>
@@ -48,7 +48,7 @@
       <div class="eyebrow" data-en="PRODUCT 001 · ENGINEERING SOFTWARE" data-fa="محصول ۰۰۱ · نرم‌افزار مهندسی">PRODUCT 001 · ENGINEERING SOFTWARE</div>
       <h1 data-en="DENVORYX <em>Hydraulic Calculator</em>" data-fa="DENVORYX <em>Hydraulic Calculator</em>">DENVORYX <em>Hydraulic Calculator</em></h1>
       <p class="lead" data-en="A practical desktop tool for steady-state hydraulic calculations in a single pressurized pipe segment. Compare established friction-loss methods, work in SI or English units, and review the hydraulic results in one focused workflow." data-fa="ابزاری کاربردی برای انجام محاسبات هیدرولیکی جریان پایدار در یک قطعه خط لوله تحت فشار. روش‌های متداول محاسبه افت را مقایسه کنید، با واحدهای SI یا انگلیسی کار کنید و نتایج هیدرولیکی را در یک روند کاری متمرکز بررسی کنید.">A practical desktop tool for steady-state hydraulic calculations in a single pressurized pipe segment. Compare established friction-loss methods, work in SI or English units, and review the hydraulic results in one focused workflow.</p>
-      <div class="actions"><a class="btn primary" href="https://whateveruwant.sellfile.ir/prod-2197722-DENVORYX+Hydraulic+Calculator+%D9%86%D8%B1%D9%85%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1+%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA+%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9%DB%8C.html" target="_blank" rel="noopener noreferrer" data-en="View purchase options ↗" data-fa="مشاهده شرایط خرید ↗">View purchase options ↗</a><a class="btn secondary" href="#capabilities" data-en="Explore capabilities ↓" data-fa="مشاهده قابلیت‌ها ↓">Explore capabilities ↓</a></div>
+      <div class="actions"><a class="btn primary" href="https://whateveruwant.sellfile.ir/prod-2197722-DENVORYX+Hydraulic+Calculator+%D9%86%D8%B1%D9%85%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1+%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA+%D9%87%D9%8A%D8%AF%D8%B1%D9%88%D9%84%D9%8A%DA%A9%D9%8A.html" target="_blank" rel="noopener noreferrer" data-en="View purchase options ↗" data-fa="مشاهده شرایط خرید ↗">View purchase options ↗</a><a class="btn secondary" href="#capabilities" data-en="Explore capabilities ↓" data-fa="مشاهده قابلیت‌ها ↓">Explore capabilities ↓</a></div>
     </div></section>
 
     <section class="section"><div class="container">
@@ -105,7 +105,7 @@
 
     <section class="section soft"><div class="container">
       <div class="heading"><div class="label" data-en="PURCHASE" data-fa="خرید نرم‌افزار">PURCHASE</div><h2 data-en="Get DENVORYX Hydraulic Calculator" data-fa="دریافت نرم‌افزار DENVORYX Hydraulic Calculator">Get DENVORYX Hydraulic Calculator</h2><p data-en="Purchase through the official SellFile product page." data-fa="خرید از طریق صفحه رسمی محصول در SellFile انجام می‌شود.">Purchase through the official SellFile product page.</p></div>
-      <div class="purchase"><div><div class="label" data-en="CURRENT PRODUCT PRICE" data-fa="قیمت فعلی محصول">CURRENT PRODUCT PRICE</div><h2>DENVORYX Hydraulic Calculator</h2><p data-en="Secure your copy through the official sales page." data-fa="نسخه نرم‌افزار را از طریق صفحه رسمی فروش تهیه کنید.">Secure your copy through the official sales page.</p></div><div class="price">1,490,000 <small data-en="Toman" data-fa="تومان">Toman</small></div><a class="btn primary" href="https://whateveruwant.sellfile.ir/prod-2197722-DENVORYX+Hydraulic+Calculator+%D9%86%D8%B1%D9%85%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1+%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA+%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9%DB%8C.html" target="_blank" rel="noopener noreferrer" data-en="Buy now ↗" data-fa="خرید نرم‌افزار ↗">Buy now ↗</a></div>
+      <div class="purchase"><div><div class="label" data-en="CURRENT PRODUCT PRICE" data-fa="قیمت فعلی محصول">CURRENT PRODUCT PRICE</div><h2>DENVORYX Hydraulic Calculator</h2><p data-en="Secure your copy through the official sales page." data-fa="نسخه نرم‌افزار را از طریق صفحه رسمی فروش تهیه کنید.">Secure your copy through the official sales page.</p></div><div class="price">1,490,000 <small data-en="Toman" data-fa="تومان">Toman</small></div><a class="btn primary" href="https://whateveruwant.sellfile.ir/prod-2197722-DENVORYX+Hydraulic+Calculator+%D9%86%D8%B1%D9%85%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1+%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA+%D9%87%D9%8A%D8%AF%D8%B1%D9%88%D9%84%D9%8A%DA%A9%D9%8A.html" target="_blank" rel="noopener noreferrer" data-en="Buy now ↗" data-fa="خرید نرم‌افزار ↗">Buy now ↗</a></div>
     </div></section>
 
     <section class="section"><div class="container">
