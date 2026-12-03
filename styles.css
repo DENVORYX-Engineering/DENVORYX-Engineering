@@ -548,6 +548,13 @@ body { font-size:16px; line-height:1.75; }
 .about-signature { font-size:10px; }
 .footer-inner > p, .footer-inner > span { font-size:10px; }
 
+@media (max-width:850px) {
+  .main-nav { display:none; position:absolute; top:81px; left:0; right:0; background:#0a2039; padding:20px 25px; flex-direction:column; align-items:flex-start; gap:18px; border-top:1px solid #29425b; }
+  .main-nav.open { display:flex; }
+  .nav-cta { display:none; }
+  .menu-toggle { display:block; }
+}
+
 @media (max-width:680px) {
   .main-nav a { font-size:16px; }
   .hero .eyebrow, .section-label { font-size:12px !important; }
