@@ -14,7 +14,8 @@
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Inter,Arial,sans-serif;background:#fff;line-height:1.7}
     a{color:inherit;text-decoration:none}.container{width:min(1120px,calc(100% - 44px));margin:auto}
     .top{background:var(--navy);color:#fff;padding:17px 0}.top-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{font-weight:800;letter-spacing:1.3px}.brand small{display:block;color:#78bfe8;font-size:9px;letter-spacing:2.5px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:1.3px}.brand small{display:block;color:#78bfe8;font-size:9px;letter-spacing:2.5px}
+    .brand-logo{display:block;width:52px;height:52px;object-fit:contain;flex:0 0 52px}
     .top-actions{display:flex;align-items:center;gap:12px}.top a.back{font-size:12px;color:#c5d5e4}.lang{background:transparent;color:#d9e8f6;border:1px solid #36506a;border-radius:5px;padding:7px 11px;cursor:pointer}
     .hero{background:radial-gradient(ellipse at 82% 35%,#153d60 0%,#0a2039 40%,#071629 78%);color:#fff;padding:78px 0 70px}
     .eyebrow,.label{font-size:16px;font-weight:800;letter-spacing:1.8px;color:#46b4f1;text-transform:uppercase;line-height:1.4}
@@ -35,7 +36,7 @@
     footer{background:#061426;color:#8da2b5;padding:25px 0;font-size:11px}.foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.foot a{color:#8fcff2}
     .rtl{direction:rtl;font-family:Vazirmatn,Arial,sans-serif}.rtl h1,.rtl h2,.rtl h3{letter-spacing:0}.rtl .example table td,.rtl .example table th{text-align:right}.rtl .scope ul{padding-left:0;padding-right:20px}
     @media(max-width:760px){.hero{padding:58px 0}.features{grid-template-columns:1fr 1fr}.method-grid,.scope,.faq{grid-template-columns:1fr}.purchase{display:block}.purchase .price{margin:18px 0}.top-inner{align-items:flex-start}.eyebrow,.label{font-size:15px;letter-spacing:1.2px}}
-    @media(max-width:480px){.container{width:min(100% - 30px,520px)}.features{grid-template-columns:1fr}.showcase{padding:12px}.hero h1{letter-spacing:-1px}.eyebrow,.label{font-size:14px;letter-spacing:1px}}
+    @media(max-width:480px){.brand-logo{width:46px;height:46px;flex-basis:46px}.container{width:min(100% - 30px,520px)}.features{grid-template-columns:1fr}.showcase{padding:12px}.hero h1{letter-spacing:-1px}.eyebrow,.label{font-size:14px;letter-spacing:1px}}
   
     /* Consistent typography hierarchy for the product page */
     .eyebrow,.label{font-size:18px!important;font-weight:800!important;line-height:1.35!important;letter-spacing:1.4px!important}
@@ -179,7 +180,10 @@ body { font-size: 17px; }
 </head>
 <body>
   <header class="top"><div class="container top-inner">
-    <a class="brand" href="../index.html">DENVORYX <small>ENGINEERING</small></a>
+    <a class="brand" href="../index.html" aria-label="DENVORYX Engineering home">
+      <img class="brand-logo" src="../Denvoryx%20Engineering%20Badge.png" alt="DENVORYX Engineering logo">
+      <span>DENVORYX <small>ENGINEERING</small></span>
+    </a>
     <div class="top-actions"><a class="back" href="../index.html#products" data-en="← Back to products" data-fa="بازگشت به محصولات →">← Back to products</a><button class="lang" id="languageToggle" type="button">FA</button></div>
   </div></header>
   <main>
