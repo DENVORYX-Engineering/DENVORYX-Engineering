@@ -10,9 +10,42 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=20261203-compact-v3">
-<!-- Start cookieyes banner -->
-<script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/5624578aad10729eb7350892ac02fc24/script.js"></script>
-<!-- End cookieyes banner -->
+<!-- Cookie consent signals: initialize before analytics scripts -->
+<script>
+  window.clarity = window.clarity || function () {
+    (window.clarity.q = window.clarity.q || []).push(arguments);
+  };
+
+  function updateClarityConsent(analyticsGranted, adsGranted) {
+    window.clarity("consentv2", {
+      analytics_Storage: analyticsGranted ? "granted" : "denied",
+      ad_Storage: adsGranted ? "granted" : "denied"
+    });
+  }
+
+  // Default to denied until CookieYes provides the visitor's saved choice.
+  updateClarityConsent(false, false);
+
+  // CookieYes exposes the saved consent state when its banner is initialized.
+  document.addEventListener("cookieyes_banner_load", function (event) {
+    var categories = event.detail && event.detail.categories;
+    if (!categories) return;
+    updateClarityConsent(
+      categories.analytics === true,
+      categories.advertisement === true
+    );
+  });
+
+  // Update Clarity whenever the visitor changes consent preferences.
+  document.addEventListener("cookieyes_consent_update", function (event) {
+    var accepted = event.detail && event.detail.accepted;
+    if (!Array.isArray(accepted)) return;
+    updateClarityConsent(
+      accepted.includes("analytics"),
+      accepted.includes("advertisement")
+    );
+  });
+</script>
 <!-- Start Microsoft Clarity -->
 <script type="text/javascript">
   (function(c,l,a,r,i,t,y){
@@ -22,6 +55,9 @@
   })(window, document, "clarity", "script", "zotkm9dyyr");
 </script>
 <!-- End Microsoft Clarity -->
+<!-- Start cookieyes banner -->
+<script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/5624578aad10729eb7350892ac02fc24/script.js"></script>
+<!-- End cookieyes banner -->
 </head>
 <body>
   <header class="site-header">
