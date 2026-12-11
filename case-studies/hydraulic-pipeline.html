@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08172b">
+  <meta name="description" content="A six-page engineering case study comparing Darcy–Weisbach and Hazen–Williams calculations for a pressurized pipeline using DENVORYX Hydraulic Calculator.">
+  <title>Hydraulic Pipeline Case Study | DENVORYX Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=20261203-compact-v3">
+  <style>
+    .case-hero{background:#071629;color:#fff;padding:76px 0 64px}
+    .case-hero .section-label{color:#58baf0;font-size:13px;font-weight:800;letter-spacing:1.4px}
+    .case-hero h1{max-width:900px;font-size:clamp(36px,5vw,54px);line-height:1.15;margin:16px 0}
+    .case-hero p{max-width:820px;color:#b8c8d8;font-size:17px;line-height:1.9;margin:0}
+    .case-main{background:#f5f8fb;padding:58px 0 80px}
+    .case-panel{background:#fff;border:1px solid #dfe8ef;padding:34px;margin-bottom:24px;box-shadow:0 12px 38px rgba(18,48,75,.05)}
+    .case-panel h2{color:#102840;font-size:25px;margin:0 0 14px}
+    .case-panel p{color:#52697d;font-size:16px;line-height:1.9}
+    .case-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
+    .metric{background:#f1f7fb;border:1px solid #dceaf3;padding:18px}
+    .metric strong{display:block;color:#123b5a;font-size:22px}
+    .metric span{display:block;color:#61788c;font-size:13px;margin-top:5px}
+    .case-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+    .case-button{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;background:#168bd0;color:#fff;font-weight:700;border-radius:3px}
+    .case-button.secondary{background:#eef5fa;color:#164365;border:1px solid #cfe0ec}
+    .case-note{border-left:3px solid #168bd0;background:#f1f7fb;padding:16px 20px;color:#52697d;line-height:1.85}
+    .case-fa{direction:rtl;text-align:right;font-family:Vazirmatn,Arial,sans-serif}
+    .case-fa .case-note{border-left:0;border-right:3px solid #168bd0}
+    .case-fa .case-metrics{direction:rtl}
+    .case-footer{background:#071629;color:#aebfd0;padding:24px 0;text-align:center;font-size:13px}
+    @media(max-width:680px){.case-hero{padding:54px 0}.case-main{padding:36px 0}.case-panel{padding:24px 20px}.case-metrics{grid-template-columns:1fr}.case-hero p{font-size:15px}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="../index.html">
+        <img class="brand-logo" src="../Denvoryx%20Engineering%20Badge.png" alt="DENVORYX Engineering logo">
+        <span class="brand-name">DENVORYX <small>ENGINEERING</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="../index.html">Home / خانه</a>
+        <a href="../index.html#products">Products / محصولات</a>
+        <a href="../index.html#articles">Technical Articles / مقالات فنی</a>
+      </nav>
+      <div class="nav-actions"><a class="nav-cta" href="../products/denvoryx-hydraulic-calculator.html">View Product ↗</a></div>
+    </div>
+  </header>
+  <main>
+    <section class="case-hero">
+      <div class="container">
+        <div class="section-label">ENGINEERING CASE STUDY · HYDRAULICS</div>
+        <h1>Hydraulic Calculation of a Pressurized Pipeline</h1>
+        <p>A practical comparison of the Darcy–Weisbach and Hazen–Williams methods using the same pipeline data and DENVORYX Hydraulic Calculator.</p>
+      </div>
+    </section>
+    <section class="case-main">
+      <div class="container">
+        <article class="case-panel">
+          <h2>Case Overview</h2>
+          <p>This six-page technical report documents a steady-flow calculation for a single pressurized pipe segment. Both methods are applied to the same input conditions, and their calculated friction losses and total required heads are compared.</p>
+          <div class="case-metrics">
+            <div class="metric"><strong>31.184088 m</strong><span>Darcy–Weisbach · Total required head</span></div>
+            <div class="metric"><strong>31.128252 m</strong><span>Hazen–Williams · Total required head</span></div>
+            <div class="metric"><strong>0.18%</strong><span>Difference between calculated total heads</span></div>
+          </div>
+          <div class="case-actions">
+            <a class="case-button" href="DENVORYX_Hydraulic_Pipeline_Case_Study_EN.pdf" target="_blank" rel="noopener">View English Report (PDF) ↗</a>
+            <a class="case-button secondary" href="DENVORYX_Hydraulic_Pipeline_Case_Study_FA.pdf" target="_blank" rel="noopener">View Persian Report (PDF) ↗</a>
+          </div>
+        </article>
+        <article class="case-panel">
+          <h2>Engineering Scope</h2>
+          <p>The case covers steady flow in one pressure-pipe segment with a fixed internal diameter. It is intended as a worked calculation example and a demonstration of the software workflow. It does not represent full network balancing for branched or looped systems, nor transient or water-hammer analysis.</p>
+          <div class="case-note">The close numerical agreement in this example applies only to the stated input conditions. Method selection should be based on fluid properties, flow conditions, applicable standards and engineering design requirements.</div>
+          <div class="case-actions">
+            <a class="case-button" href="../products/denvoryx-hydraulic-calculator.html">DENVORYX Hydraulic Calculator – Product Information ↗</a>
+          </div>
+        </article>
+        <article class="case-panel case-fa" lang="fa" dir="rtl">
+          <h2>معرفی مطالعه موردی</h2>
+          <p>این گزارش فنی شش‌صفحه‌ای، محاسبات جریان پایدار در یک قطعه خط لوله تحت فشار را مستند می‌کند. در این مطالعه، روش‌های دارسی–وایسباخ و هیزن–ویلیامز با داده‌های ورودی یکسان اجرا و افت بار اصطکاکی و هد کل مورد نیاز آن‌ها مقایسه شده است.</p>
+          <div class="case-metrics">
+            <div class="metric"><strong>31.184088 m</strong><span>دارسی–وایسباخ · هد کل مورد نیاز</span></div>
+            <div class="metric"><strong>31.128252 m</strong><span>هیزن–ویلیامز · هد کل مورد نیاز</span></div>
+            <div class="metric"><strong>0.18%</strong><span>اختلاف هد کل محاسبه‌شده</span></div>
+          </div>
+          <div class="case-actions">
+            <a class="case-button" href="DENVORYX_Hydraulic_Pipeline_Case_Study_FA.pdf" target="_blank" rel="noopener">مشاهده گزارش فارسی (PDF) ↗</a>
+            <a class="case-button secondary" href="DENVORYX_Hydraulic_Pipeline_Case_Study_EN.pdf" target="_blank" rel="noopener">مشاهده گزارش انگلیسی (PDF) ↗</a>
+          </div>
+          <h2 style="margin-top:30px">محدوده تحلیل</h2>
+          <p>این مطالعه به جریان پایدار در یک قطعه خط لوله تحت فشار با قطر داخلی ثابت محدود است. هدف آن ارائه یک مثال محاسباتی و نمایش روند کار نرم‌افزار است؛ تحلیل شبکه‌های منشعب یا حلقوی و بررسی جریان‌های گذرا و ضربه قوچ در محدوده این مطالعه قرار ندارند.</p>
+          <div class="case-note">نزدیکی نتایج عددی در این مثال فقط به شرایط ورودی مشخص‌شده مربوط است. انتخاب روش محاسباتی باید بر اساس خواص سیال، شرایط جریان، استانداردهای قابل اعمال و الزامات طراحی مهندسی انجام شود.</div>
+          <div class="case-actions">
+            <a class="case-button" href="../products/denvoryx-hydraulic-calculator.html">اطلاعات محصول DENVORYX Hydraulic Calculator ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="case-footer">© DENVORYX Engineering · Better Calculations. Smarter Engineering.</footer>
+</body>
+</html>
