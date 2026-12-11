@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08172b">
+  <meta name="description" content="مطالعه موردی محاسبات هیدرولیکی خط لوله تحت فشار و مقایسه روش‌های دارسی–وایسباخ و هیزن–ویلیامز با نرم‌افزار DENVORYX.">
+  <title>مطالعه موردی محاسبات هیدرولیکی خط لوله | DENVORYX Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=20261203-compact-v3">
+  <style>
+    body{font-family:Vazirmatn,Arial,sans-serif}
+    .case-hero{background:#071629;color:#fff;padding:76px 0 64px}
+    .case-hero .section-label{color:#58baf0;font-size:13px;font-weight:800;letter-spacing:1px}
+    .case-hero h1{max-width:900px;font-size:clamp(32px,5vw,50px);line-height:1.5;margin:16px 0}
+    .case-hero p{max-width:820px;color:#b8c8d8;font-size:17px;line-height:2;margin:0}
+    .case-main{background:#f5f8fb;padding:58px 0 80px}
+    .case-panel{background:#fff;border:1px solid #dfe8ef;padding:34px;margin-bottom:24px;box-shadow:0 12px 38px rgba(18,48,75,.05)}
+    .case-panel h2{color:#102840;font-size:24px;margin:0 0 14px}
+    .case-panel p{color:#52697d;font-size:16px;line-height:2}
+    .case-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
+    .metric{background:#f1f7fb;border:1px solid #dceaf3;padding:18px}
+    .metric strong{display:block;color:#123b5a;font-size:22px;direction:ltr;text-align:right}
+    .metric span{display:block;color:#61788c;font-size:13px;margin-top:5px}
+    .case-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+    .case-button{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;background:#168bd0;color:#fff;font-weight:700;border-radius:3px}
+    .case-note{border-right:3px solid #168bd0;background:#f1f7fb;padding:16px 20px;color:#52697d;line-height:2}
+    .case-footer{background:#071629;color:#aebfd0;padding:24px 0;text-align:center;font-size:13px}
+    @media(max-width:680px){.case-hero{padding:54px 0}.case-main{padding:36px 0}.case-panel{padding:24px 20px}.case-metrics{grid-template-columns:1fr}.case-hero p{font-size:15px}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="../index.html">
+        <img class="brand-logo" src="../Denvoryx%20Engineering%20Badge.png" alt="لوگوی DENVORYX Engineering">
+        <span class="brand-name">DENVORYX <small>ENGINEERING</small></span>
+      </a>
+      <nav class="main-nav" aria-label="ناوبری اصلی">
+        <a href="../index.html">خانه</a>
+        <a href="../index.html#products">محصولات</a>
+        <a href="../index.html#articles">مقالات فنی</a>
+      </nav>
+      <div class="nav-actions"><a class="nav-cta" href="../products/denvoryx-hydraulic-calculator.html">مشاهده محصول</a></div>
+    </div>
+  </header>
+  <main>
+    <section class="case-hero">
+      <div class="container">
+        <div class="section-label">مطالعه موردی مهندسی · هیدرولیک</div>
+        <h1>محاسبات هیدرولیکی خط لوله تحت فشار</h1>
+        <p>مقایسه کاربردی روش‌های دارسی–وایسباخ و هیزن–ویلیامز با استفاده از داده‌های یکسان خط لوله و نرم‌افزار DENVORYX Hydraulic Calculator.</p>
+      </div>
+    </section>
+    <section class="case-main">
+      <div class="container">
+        <article class="case-panel">
+          <h2>معرفی مطالعه موردی</h2>
+          <p>این گزارش فنی شش‌صفحه‌ای، محاسبات جریان پایدار در یک قطعه خط لوله تحت فشار را مستند می‌کند. در این مطالعه، روش‌های دارسی–وایسباخ و هیزن–ویلیامز با داده‌های ورودی یکسان اجرا و افت بار اصطکاکی و هد کل مورد نیاز آن‌ها مقایسه شده است.</p>
+          <div class="case-metrics">
+            <div class="metric"><strong>31.184088 m</strong><span>دارسی–وایسباخ · هد کل مورد نیاز</span></div>
+            <div class="metric"><strong>31.128252 m</strong><span>هیزن–ویلیامز · هد کل مورد نیاز</span></div>
+            <div class="metric"><strong>0.18%</strong><span>اختلاف هد کل محاسبه‌شده</span></div>
+          </div>
+          <div class="case-actions">
+            <a class="case-button" href="DENVORYX_Hydraulic_Pipeline_Case_Study_FA.pdf" target="_blank" rel="noopener">مشاهده گزارش فارسی (PDF) ↗</a>
+          </div>
+        </article>
+        <article class="case-panel">
+          <h2>محدوده تحلیل</h2>
+          <p>این مطالعه به جریان پایدار در یک قطعه خط لوله تحت فشار با قطر داخلی ثابت محدود است. هدف آن ارائه یک مثال محاسباتی و نمایش روند کار نرم‌افزار است؛ تحلیل شبکه‌های منشعب یا حلقوی و بررسی جریان‌های گذرا و ضربه قوچ در محدوده این مطالعه قرار ندارند.</p>
+          <div class="case-note">نزدیکی نتایج عددی در این مثال فقط به شرایط ورودی مشخص‌شده مربوط است. انتخاب روش محاسباتی باید بر اساس خواص سیال، شرایط جریان، استانداردهای قابل اعمال و الزامات طراحی مهندسی انجام شود.</div>
+          <div class="case-actions">
+            <a class="case-button" href="../products/denvoryx-hydraulic-calculator.html">اطلاعات محصول DENVORYX Hydraulic Calculator ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="case-footer">© DENVORYX Engineering · Better Calculations. Smarter Engineering.</footer>
+</body>
+</html>
