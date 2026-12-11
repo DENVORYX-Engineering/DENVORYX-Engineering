@@ -9,6 +9,8 @@ function setLanguage(lang){
   localStorage.setItem("denvoryx-language",lang);
   document.documentElement.lang=lang;
   document.body.classList.toggle("rtl",lang==="fa");
+  const caseStudyLink=document.getElementById("caseStudyLink");
+  if(caseStudyLink)caseStudyLink.href=lang==="fa"?"case-studies/hydraulic-pipeline-fa.html":"case-studies/hydraulic-pipeline.html";
 
   document.querySelectorAll("[data-i18n]").forEach(el=>{
     const key=el.dataset.i18n;
