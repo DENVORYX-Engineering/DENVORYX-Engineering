@@ -73,6 +73,15 @@
             <span class="article-link" data-i18n="read1">Read technical article ↗</span>
           </div>
         </a>
+        <a class="article-card" id="caseStudyListLink" href="../case-studies/hydraulic-pipeline.html">
+          <div class="article-card-index">02</div>
+          <div class="article-card-copy">
+            <span class="article-tag" data-i18n="caseStudyTag">HYDRAULIC CASE STUDY</span>
+            <h2 data-i18n="caseStudyTitle">Hydraulic Calculation of a Pressurized Pipeline</h2>
+            <p data-i18n="caseStudyDesc">A practical case study comparing Darcy–Weisbach and Hazen–Williams methods using the same pipeline data and DENVORYX Hydraulic Calculator.</p>
+            <span class="article-link" data-i18n="caseStudyRead">View case study and PDF report ↗</span>
+          </div>
+        </a>
       </div>
       <a class="articles-home-link" href="../index.html#home" data-i18n="homeLink">← Back to DENVORYX Engineering</a>
     </div>
@@ -87,12 +96,12 @@
 </footer>
 <script>
 const translations={
-  en:{navHome:"Home",navProducts:"Products",navArticles:"Technical Articles",navAbout:"About",navSupport:"Support",navExplore:"Explore products",eyebrow:"DENVORYX ENGINEERING / KNOWLEDGE",title:"Technical Articles &amp; <em>Engineering Guides</em>",intro:"Practical technical guides, engineering calculations and applied knowledge for real-world work.",tag1:"HYDRAULICS",article1Title:"Darcy–Weisbach Head Loss Calculation in Pipe Systems",article1Desc:"A practical guide with a verified pipe-flow example and step-by-step calculation of velocity, Reynolds number, Darcy friction factor and head loss.",read1:"Read technical article ↗",homeLink:"← Back to DENVORYX Engineering",footerText:"Engineering Software &amp; Digital Solutions"},
-  fa:{navHome:"خانه",navProducts:"محصولات",navArticles:"مقالات فنی",navAbout:"درباره ما",navSupport:"پشتیبانی",navExplore:"مشاهده محصولات",eyebrow:"DENVORYX ENGINEERING / دانش فنی",title:"مقالات فنی و <em>راهنماهای مهندسی</em>",intro:"راهنماهای کاربردی، محاسبات مهندسی و دانش فنی برای استفاده در مسائل واقعی مهندسی.",tag1:"هیدرولیک",article1Title:"محاسبه افت هد در خطوط لوله با روش دارسی–ویسباخ",article1Desc:"راهنمایی کاربردی همراه با مثال کنترل‌شده جریان در لوله و محاسبه مرحله‌به‌مرحله سرعت، عدد رینولدز، ضریب اصطکاک دارسی و افت هد.",read1:"مطالعه مقاله فنی ←",homeLink:"بازگشت به وب‌سایت DENVORYX →",footerText:"نرم‌افزارهای مهندسی و راهکارهای دیجیتال"}
+  en:{navHome:"Home",navProducts:"Products",navArticles:"Technical Articles",navAbout:"About",navSupport:"Support",navExplore:"Explore products",eyebrow:"DENVORYX ENGINEERING / KNOWLEDGE",title:"Technical Articles &amp; <em>Engineering Guides</em>",intro:"Practical technical guides, engineering calculations and applied knowledge for real-world work.",tag1:"HYDRAULICS",article1Title:"Darcy–Weisbach Head Loss Calculation in Pipe Systems",article1Desc:"A practical guide with a verified pipe-flow example and step-by-step calculation of velocity, Reynolds number, Darcy friction factor and head loss.",read1:"Read technical article ↗",caseStudyTag:"HYDRAULIC CASE STUDY",caseStudyTitle:"Hydraulic Calculation of a Pressurized Pipeline",caseStudyDesc:"A practical case study comparing Darcy–Weisbach and Hazen–Williams methods using the same pipeline data and DENVORYX Hydraulic Calculator.",caseStudyRead:"View case study and PDF report ↗",homeLink:"← Back to DENVORYX Engineering",footerText:"Engineering Software &amp; Digital Solutions"},
+  fa:{navHome:"خانه",navProducts:"محصولات",navArticles:"مقالات فنی",navAbout:"درباره ما",navSupport:"پشتیبانی",navExplore:"مشاهده محصولات",eyebrow:"DENVORYX ENGINEERING / دانش فنی",title:"مقالات فنی و <em>راهنماهای مهندسی</em>",intro:"راهنماهای کاربردی، محاسبات مهندسی و دانش فنی برای استفاده در مسائل واقعی مهندسی.",tag1:"هیدرولیک",article1Title:"محاسبه افت هد در خطوط لوله با روش دارسی–ویسباخ",article1Desc:"راهنمایی کاربردی همراه با مثال کنترل‌شده جریان در لوله و محاسبه مرحله‌به‌مرحله سرعت، عدد رینولدز، ضریب اصطکاک دارسی و افت هد.",read1:"مطالعه مقاله فنی ←",caseStudyTag:"مطالعه موردی هیدرولیک",caseStudyTitle:"محاسبات هیدرولیکی خط لوله تحت فشار",caseStudyDesc:"مطالعه‌ای کاربردی برای مقایسه روش‌های دارسی–ویسباخ و هیزن–ویلیامز با داده‌های یکسان خط لوله و نرم‌افزار DENVORYX Hydraulic Calculator.",caseStudyRead:"مشاهده مطالعه موردی و گزارش PDF ←",homeLink:"بازگشت به وب‌سایت DENVORYX →",footerText:"نرم‌افزارهای مهندسی و راهکارهای دیجیتال"}
 };
 let currentLang=localStorage.getItem("denvoryx-language")==="fa"?"fa":"en";
 const toggle=document.getElementById("langToggle");
-function setLanguage(lang){currentLang=lang;localStorage.setItem("denvoryx-language",lang);document.documentElement.lang=lang;document.body.classList.toggle("rtl",lang==="fa");document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.innerHTML=translations[lang][key]});toggle.textContent=lang==="en"?"FA":"EN";}
+function setLanguage(lang){currentLang=lang;localStorage.setItem("denvoryx-language",lang);document.documentElement.lang=lang;document.body.classList.toggle("rtl",lang==="fa");const caseStudyLink=document.getElementById("caseStudyListLink");if(caseStudyLink)caseStudyLink.href=lang==="fa"?"../case-studies/hydraulic-pipeline-fa.html":"../case-studies/hydraulic-pipeline.html";document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.innerHTML=translations[lang][key]});toggle.textContent=lang==="en"?"FA":"EN";}
 setLanguage(currentLang);
 toggle.addEventListener("click",()=>setLanguage(currentLang==="en"?"fa":"en"));
 const menu=document.getElementById("menuToggle");
