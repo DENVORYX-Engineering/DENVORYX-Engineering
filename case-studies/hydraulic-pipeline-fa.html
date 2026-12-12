@@ -39,11 +39,17 @@
         <span class="brand-name">DENVORYX <small>ENGINEERING</small></span>
       </a>
       <nav class="main-nav" aria-label="ناوبری اصلی">
-        <a href="../index.html">خانه</a>
+        <a href="../index.html#home">خانه</a>
         <a href="../index.html#products">محصولات</a>
-        <a href="../index.html#articles">مقالات فنی</a>
+        <a href="../articles/index.html">مقالات فنی</a>
+        <a href="../index.html#about">درباره ما</a>
+        <a href="../index.html#support">پشتیبانی</a>
       </nav>
-      <div class="nav-actions"><a class="nav-cta" href="../products/denvoryx-hydraulic-calculator.html">مشاهده محصول</a></div>
+      <div class="nav-actions">
+        <a class="lang-toggle" href="hydraulic-pipeline.html" lang="en" hreflang="en" aria-label="Switch to English">EN</a>
+        <a class="nav-cta" href="../products/denvoryx-hydraulic-calculator.html">مشاهده محصول</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="باز کردن منو" aria-expanded="false">☰</button>
+      </div>
     </div>
   </header>
   <main>
@@ -57,6 +63,7 @@
     <section class="case-main">
       <div class="container">
         <article class="case-panel">
+          <a class="article-back" href="../articles/index.html">→ مقالات فنی</a>
           <h2>معرفی مطالعه موردی</h2>
           <p>این گزارش فنی شش‌صفحه‌ای، محاسبات جریان پایدار در یک قطعه خط لوله تحت فشار را مستند می‌کند. در این مطالعه، روش‌های دارسی–وایسباخ و هیزن–ویلیامز با داده‌های ورودی یکسان اجرا و افت بار اصطکاکی و هد کل مورد نیاز آن‌ها مقایسه شده است.</p>
           <div class="case-metrics">
@@ -80,5 +87,19 @@
     </section>
   </main>
   <footer class="case-footer">© DENVORYX Engineering · Better Calculations. Smarter Engineering.</footer>
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    menuToggle.addEventListener("click", () => {
+      const nav = document.querySelector(".main-nav");
+      const isOpen = nav.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+    document.querySelectorAll(".main-nav a").forEach(link => {
+      link.addEventListener("click", () => {
+        document.querySelector(".main-nav").classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
 </body>
 </html>
