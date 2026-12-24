@@ -254,15 +254,32 @@ body { font-size: 17px; }
 <!-- Start cookieyes banner -->
 <script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/5624578aad10729eb7350892ac02fc24/script.js"></script>
 <!-- End cookieyes banner -->
+<link rel="stylesheet" href="../styles.css?v=20261224">
+<style>
+.site-header .container,.site-footer .container{width:min(1160px,calc(100% - 48px))}.site-header .nav-wrap{display:flex;align-items:center;justify-content:space-between}.site-header .brand{display:flex;align-items:center;gap:11px;color:white}.site-header .brand-name small{display:block;color:#91a9c2;font-size:8px;letter-spacing:3.2px}.site-header .main-nav,.site-header .nav-actions{display:flex;align-items:center}.site-header .brand-logo,.site-footer .brand-logo{width:48px;height:48px;flex:0 0 48px}.site-footer{background:#061426;color:#8da2b5;padding:30px 0}.site-footer .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.site-footer .brand{display:flex;align-items:center;color:white;gap:11px}.site-footer .footer-socials{display:flex;align-items:center;gap:14px}.site-footer .footer-icon{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5}.site-footer .footer-socials a{display:inline-flex;align-items:center;gap:5px}.site-footer p{margin:0}.rtl .site-header .main-nav{margin-left:0;margin-right:auto}.site-header .menu-toggle{display:none}@media(max-width:900px){.site-header .main-nav{display:none;position:absolute;top:82px;left:0;right:0;background:#071629;padding:20px 24px;margin:0;flex-direction:column;align-items:stretch;gap:16px}.site-header .main-nav.open{display:flex}.site-header .menu-toggle{display:block}.site-header .nav-cta{display:none}}
+</style>
 </head>
 <body>
-  <header class="top"><div class="container top-inner">
-    <a class="brand" href="../index.html" aria-label="DENVORYX Engineering home">
-      <img class="brand-logo" src="../Denvoryx%20Engineering%20Badge.png" alt="DENVORYX Engineering logo">
-      <span>DENVORYX <small>ENGINEERING</small></span>
-    </a>
-    <div class="top-actions"><a class="back" href="../index.html#products" data-en="← Back to products" data-fa="بازگشت به محصولات →">← Back to products</a><button class="lang" id="languageToggle" type="button">FA</button></div>
-  </div></header>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="../index.html#home" aria-label="DENVORYX Engineering home">
+        <img class="brand-logo" src="../Denvoryx%20Engineering%20Badge.png" alt="DENVORYX Engineering logo">
+        <span class="brand-name">DENVORYX <small>ENGINEERING</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="../index.html#home" data-en="Home" data-fa="خانه">Home</a>
+        <a href="../index.html#products" data-en="Products" data-fa="محصولات">Products</a>
+        <a href="../articles/index.html" data-en="Technical Articles" data-fa="مقالات فنی">Technical Articles</a>
+        <a href="../index.html#about" data-en="About" data-fa="درباره ما">About</a>
+        <a href="../index.html#support" data-en="Support" data-fa="پشتیبانی">Support</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">FA</button>
+        <a class="nav-cta" href="../index.html#products" data-en="Explore products" data-fa="مشاهده محصولات">Explore products</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
   <main>
     <section class="hero"><div class="container">
       <div class="eyebrow" data-en="PRODUCT 001 · ENGINEERING SOFTWARE" data-fa="محصول ۰۰۱ · نرم‌افزار مهندسی">PRODUCT 001 · ENGINEERING SOFTWARE</div>
@@ -373,23 +390,45 @@ body { font-size: 17px; }
         <article><h3 data-en="How is the software license activated?" data-fa="مجوز نرم‌افزار چگونه فعال می‌شود؟">How is the software license activated?</h3><p data-en="Send your Device ID to DENVORYX. A license file for that device will be issued and selected during the first launch." data-fa="شناسه دستگاه خود را برای DENVORYX ارسال می‌کنید. فایل مجوز مخصوص همان دستگاه صادر می‌شود و در نخستین اجرا آن را انتخاب می‌کنید.">Send your Device ID to DENVORYX. A license file for that device will be issued and selected during the first launch.</p></article>
         <article><h3 data-en="How can I get support?" data-fa="چگونه می‌توانم پشتیبانی دریافت کنم؟">How can I get support?</h3><p data-en="Contact DENVORYX Engineering at denvoryx.engineering@proton.me or through the official Telegram channel." data-fa="از طریق ایمیل denvoryx.engineering@proton.me یا کانال رسمی تلگرام با DENVORYX Engineering در ارتباط باشید.">Contact DENVORYX Engineering at denvoryx.engineering@proton.me or through the official Telegram channel.</p></article>
       </div>
-      <div class="actions" style="margin-top:28px"><a class="btn primary" href="mailto:denvoryx.engineering@proton.me" data-en="Contact support" data-fa="ارتباط با پشتیبانی">Contact support</a><a class="btn" style="border:1px solid #168fd5;color:#127db8" href="https://t.me/DenvoryxUpdates" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div>
+      <div class="actions" style="margin-top:28px"><a class="btn primary" href="https://whateveruwant.sellfile.ir/prod-2197722-DENVORYX+Hydraulic+Calculator+%7C+%D9%86%D8%B1%D9%85%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1+%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA+%D9%87%DB%8C%D8%AF%D8%B1%D9%88%D9%84%DB%8C%DA%A9%DB%8C.html?r=6439" target="_blank" rel="noopener noreferrer" onclick="if(window.clarity){window.clarity('set','conversion','sellfile_purchase_click');window.clarity('event','sellfile_purchase_click');}" data-en="View purchase options ↗" data-fa="مشاهده شرایط خرید ↗">View purchase options ↗</a><a class="btn primary" href="mailto:denvoryx.engineering@proton.me" data-en="Contact support" data-fa="ارتباط با پشتیبانی">Contact support</a><a class="btn" style="border:1px solid #168fd5;color:#127db8" href="https://t.me/DenvoryxUpdates" target="_blank" rel="noopener noreferrer">Telegram ↗</a></div>
     </div></section>
   </main>
-  <footer><div class="container foot"><span>© <span id="year"></span> DENVORYX Engineering</span><a href="../index.html" data-en="Back to DENVORYX Engineering" data-fa="بازگشت به DENVORYX Engineering">Back to DENVORYX Engineering</a><a href="https://t.me/DenvoryxUpdates" target="_blank" rel="noopener noreferrer">Telegram</a></div></footer>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="../index.html#home">
+        <img class="brand-logo" src="../Denvoryx%20Engineering%20Badge.png" alt="DENVORYX Engineering logo">
+        <span class="brand-name">DENVORYX <small>ENGINEERING</small></span>
+      </a>
+
+      <p data-en="Engineering Software &amp; Digital Solutions" data-fa="نرم‌افزارهای مهندسی و راهکارهای دیجیتال">Engineering Software & Digital Solutions</p>
+
+      <div class="footer-socials">
+        <a href="mailto:denvoryx.engineering@proton.me">Email</a>
+        
+        
+        <a href="https://www.linkedin.com/company/145480589/" target="_blank" rel="noopener noreferrer"><svg class="footer-icon linkedin-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10M5 5v.1M10 19v-6a4 4 0 0 1 8 0v6M10 9v10"></path></svg>LinkedIn</a>
+        <a href="https://t.me/DenvoryxUpdates" target="_blank" rel="noopener noreferrer"><svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 3.8 9.7c-.9.4-.9 1.6.1 1.9l4.4 1.4 1.6 5.1c.3.9 1.4 1.1 2 .4l2.5-3 4.5 3.3c.8.6 1.9.1 2.1-.9L23 4.2c.2-.9-.9-1.6-2-.9ZM8.3 13l9.4-6.1-7.5 7.5"></path></svg>Telegram</a>
+      </div>
+
+      <span>© <span id="year"></span> DENVORYX Engineering</span>
+    </div>
+  </footer>
   <script>
-    const toggle=document.getElementById("languageToggle");
+    const toggle=document.getElementById("langToggle");
     function setLanguage(lang){
       document.documentElement.lang=lang;
       document.body.classList.toggle("rtl",lang==="fa");
       document.querySelectorAll("[data-en][data-fa]").forEach(el=>{el.innerHTML=el.dataset[lang];});
       toggle.textContent=lang==="en"?"FA":"EN";
-      localStorage.setItem("denvoryx-product-language",lang);
+      localStorage.setItem("denvoryx-language",lang);
     }
-    const saved=localStorage.getItem("denvoryx-product-language");
+    const saved=localStorage.getItem("denvoryx-language");
     setLanguage(saved==="fa"?"fa":"en");
     toggle.addEventListener("click",()=>setLanguage(document.documentElement.lang==="en"?"fa":"en"));
     document.getElementById("year").textContent=new Date().getFullYear();
+    const menu=document.getElementById("menuToggle"), nav=document.querySelector(".main-nav");
+    menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));});
+    nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false");}));
   </script>
 </body>
 </html>
