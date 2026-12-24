@@ -35,21 +35,21 @@
 <body>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="../index.html">
-        <img class="brand-logo" src="../Denvoryx%20Engineering%20Badge.png" alt="لوگوی DENVORYX Engineering">
+      <a class="brand" href="../index.html#home" aria-label="DENVORYX Engineering home">
+        <img class="brand-logo" src="../Denvoryx%20Engineering%20Badge.png" alt="DENVORYX Engineering logo">
         <span class="brand-name">DENVORYX <small>ENGINEERING</small></span>
       </a>
-      <nav class="main-nav" aria-label="ناوبری اصلی">
-        <a href="../index.html#home">خانه</a>
-        <a href="../index.html#products">محصولات</a>
-        <a href="../articles/index.html">مقالات فنی</a>
-        <a href="../index.html#about">درباره ما</a>
-        <a href="../index.html#support">پشتیبانی</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="../index.html#products" data-i18n="navProducts">Products</a>
+        <a href="../articles/index.html" data-i18n="navArticles">Technical Articles</a>
+        <a href="../index.html#about" data-i18n="navAbout">About</a>
+        <a href="../index.html#support" data-i18n="navSupport">Support</a>
       </nav>
       <div class="nav-actions">
-        <a class="lang-toggle" href="hydraulic-pipeline.html" lang="en" hreflang="en" aria-label="Switch to English">EN</a>
-        <a class="nav-cta" href="../products/denvoryx-hydraulic-calculator.html">مشاهده محصول</a>
-        <button class="menu-toggle" id="menuToggle" type="button" aria-label="باز کردن منو" aria-expanded="false">☰</button>
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">FA</button>
+        <a class="nav-cta" href="../index.html#products" data-i18n="navExplore">Explore products</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
       </div>
     </div>
   </header>
@@ -87,7 +87,26 @@
       </div>
     </section>
   </main>
-  <footer class="case-footer">© DENVORYX Engineering · Better Calculations. Smarter Engineering.</footer>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="../index.html#home">
+        <img class="brand-logo" src="../Denvoryx%20Engineering%20Badge.png" alt="DENVORYX Engineering logo">
+        <span class="brand-name">DENVORYX <small>ENGINEERING</small></span>
+      </a>
+
+      <p data-i18n="footerText">Engineering Software & Digital Solutions</p>
+
+      <div class="footer-socials">
+        <a href="mailto:denvoryx.engineering@proton.me">Email</a>
+        
+        
+        <a href="https://www.linkedin.com/company/145480589/" target="_blank" rel="noopener noreferrer"><svg class="footer-icon linkedin-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10M5 5v.1M10 19v-6a4 4 0 0 1 8 0v6M10 9v10"></path></svg>LinkedIn</a>
+        <a href="https://t.me/DenvoryxUpdates" target="_blank" rel="noopener noreferrer"><svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 3.8 9.7c-.9.4-.9 1.6.1 1.9l4.4 1.4 1.6 5.1c.3.9 1.4 1.1 2 .4l2.5-3 4.5 3.3c.8.6 1.9.1 2.1-.9L23 4.2c.2-.9-.9-1.6-2-.9ZM8.3 13l9.4-6.1-7.5 7.5"></path></svg>Telegram</a>
+      </div>
+
+      <span>© <span id="year"></span> DENVORYX Engineering</span>
+    </div>
+  </footer>
   <script>
     const menuToggle = document.getElementById("menuToggle");
     menuToggle.addEventListener("click", () => {
@@ -102,5 +121,19 @@
       });
     });
   </script>
+
+<script>
+  const menuToggle = document.getElementById("menuToggle");
+  menuToggle.addEventListener("click", () => {
+    const nav = document.querySelector(".main-nav");
+    const isOpen = nav.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+  document.querySelectorAll(".main-nav a").forEach(link => link.addEventListener("click", () => {
+    document.querySelector(".main-nav").classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+  }));
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
